@@ -1,0 +1,17 @@
+- targets:
+    - 172.20.100.5
+  labels:
+    name: "Q10-ASR902-PE"
+    site: "Q10"
+
+- targets:
+    - 172.20.100.154
+  labels:
+    name: "Q10-DCN-SW01"
+    site: "Q10"
+
+- targets:
+    - 172.20.100.166
+  labels:
+    name: "Q10-CIENA-SW01"
+    site: "Q10"

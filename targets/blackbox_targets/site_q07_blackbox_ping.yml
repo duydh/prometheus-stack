@@ -1,0 +1,17 @@
+- targets:
+    - 172.20.100.6
+  labels:
+    name: "Q07-ASR902-PE"
+    site: "Q07"
+
+- targets:
+    - 172.20.102.194
+  labels:
+    name: "Q07-DCN-SW01"
+    site: "Q07"
+
+- targets:
+    - 172.20.100.170
+  labels:
+    name: "Q07-CIENA-SW01"
+    site: "Q07"

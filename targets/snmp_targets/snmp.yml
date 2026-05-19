@@ -1,0 +1,29 @@
+- targets:
+    - 172.20.100.1
+  labels:
+    module: if_traffic_minimal
+    auth: RT-CORE
+
+- targets:
+    - 172.20.100.2
+  labels:
+    module: if_traffic_minimal
+    auth: RT-CORE
+
+- targets:
+    - 172.20.100.9
+  labels:
+    module: cisco_cbqos_minimal
+    auth: RT-CORE
+
+- targets:
+    - 172.20.100.1
+  labels:
+    module: cisco_cbqos_minimal
+    auth: RT-CORE
+
+- targets:
+    - 172.20.100.2
+  labels:
+    module: cisco_cbqos_minimal
+    auth: RT-CORE
